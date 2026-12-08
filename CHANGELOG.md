@@ -1,5 +1,17 @@
 # Changelog
 
+## [4.10.0](https://github.com/willdady/platypus/compare/v4.9.0...v4.10.0) (2026-12-08)
+
+
+### Features
+
+* **frontend:** move Users to Instance administration ([#2321](https://github.com/willdady/platypus/issues/2321)) ([d2f65fe](https://github.com/willdady/platypus/commit/d2f65fed3a38a584e9be0d25fe7b27ed3df23081))
+
+
+### Bug Fixes
+
+* **frontend:** put Organization Skills imports on a second row ([#2324](https://github.com/willdady/platypus/issues/2324)) ([168462a](https://github.com/willdady/platypus/commit/168462a5dd3ecd2d19554591427655e0cb9c4cdf))
+
 ## [4.9.0](https://github.com/willdady/platypus/compare/v4.8.0...v4.9.0) (2026-12-06)
 
 
